@@ -1,0 +1,12 @@
+{
+  "name": "Jackson's Tree Service, LLC",
+  "short_name": "Jackson's Tree",
+  "description": "Family-owned tree service in Raleigh, NC since 1984. Tree removal, crane service, stump grinding and emergency storm response.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F7F5EF",
+  "theme_color": "#1B2926",
+  "icons": [
+    { "src": "assets/img/logo-square.png", "sizes": "700x700", "type": "image/png" }
+  ]
+}

@@ -1,0 +1,10 @@
+/* Bricolage Grotesque — variable font (weight 400–800, optical size 12–96)
+   Self-hosted under the SIL Open Font License (see OFL.txt). */
+@font-face {
+  font-family: 'Bricolage Grotesque';
+  font-style: normal;
+  font-weight: 400 800;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url('bricolage-grotesque-var.woff2') format('woff2');
+}
